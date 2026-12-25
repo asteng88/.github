@@ -1,0 +1,51 @@
+name: Bug Report
+description: Report a bug, crash, or unexpected behavior
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report an issue! Providing clear environment details helps reproduce and fix it quickly.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Launch the app...
+        2. Click / run...
+        3. Observe error...
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows 11
+        - Windows 10
+        - Linux (Fedora)
+        - Linux (Arch / Omarchy)
+        - Linux (Ubuntu / Debian / Other)
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Real Retro Hardware (C64U / ZX Spectrum)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App Version / Release Tag
+      placeholder: e.g. v1.0.3 or commit SHA
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, Screenshots, or Error Output
+      description: Paste any terminal logs or drag-and-drop screenshots here.
+      render: shell
